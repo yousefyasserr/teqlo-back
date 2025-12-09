@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teqlo Studios — Knitwear Drop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-ribbon">60% live sale — free express shipping over $150</div>
+
+  <header class="site-header">
+    <div class="brand">Teqlo Studios</div>
+    <nav class="nav-links">
+      <div class="nav-item has-sub">
+        <button class="nav-trigger" aria-expanded="false">Shop Now</button>
+        <div class="submenu" role="menu">
+          <a href="#new" role="menuitem">New Arrivals</a>
+          <a href="#best" role="menuitem">Best Seller</a>
+          <a href="#men" role="menuitem">Men</a>
+          <a href="#women" role="menuitem">Women</a>
+        </div>
+      </div>
+      <a href="#accessories">Accessories</a>
+      <a href="#collections">Collections</a>
+      <a href="#newsletter">Updates</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost">Search</button>
+      <button class="ghost">Account</button>
+      <button class="pill">Cart</button>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Edition 04 · Knit Capsule</p>
+        <h1>Airy knits. Sharp silhouettes. Built for long nights and light mornings.</h1>
+        <p class="lede">A focused drop of boxy polos, openwork textures, and draped cardigans crafted to move between seasons.</p>
+        <div class="hero-ctas">
+          <a class="pill primary" href="#products">Shop the drop</a>
+          <a class="pill ghost" href="#new">See new arrivals</a>
+        </div>
+        <div class="hero-meta">
+          <span>Plant-based yarns</span>
+          <span>Designed in Cairo</span>
+          <span>Made in small batches</span>
+        </div>
+      </div>
+      <div class="hero-card" id="best">
+        <div class="badge">Best seller</div>
+        <div class="hero-slider" aria-label="Featured lookbook">
+          <div class="hero-slide active" data-title="Knit Cardigan">
+            <img src="images/products/Knit cardigan.jpg" alt="Knit Cardigan" />
+            <div class="hero-caption">Knit Cardigan</div>
+          </div>
+          <div class="hero-slide" data-title="Leather Jacket">
+            <img src="images/products/leatherjacket.jpg" alt="Leather Jacket" />
+            <div class="hero-caption">Leather Jacket</div>
+          </div>
+          <div class="hero-slide" data-title="Wide Leg Pants">
+            <img src="images/products/wide_leg_pants.jpg" alt="Wide Leg Pants" />
+            <div class="hero-caption">Wide Leg Pants</div>
+          </div>
+          <div class="hero-slide" data-title="Handmade Scarf">
+            <img src="images/products/handemade_scarf.jpg" alt="Handmade Scarf" />
+            <div class="hero-caption">Handmade Scarf</div>
+          </div>
+          <button class="hero-nav prev" aria-label="Previous slide">‹</button>
+          <button class="hero-nav next" aria-label="Next slide">›</button>
+          <div class="hero-dots" role="tablist" aria-label="Featured looks">
+            <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="dot" data-index="3" aria-label="Slide 4"></button>
+          </div>
+        </div>
+        <div class="card-content">
+          <div>
+            <p class="card-kicker">Featured pick</p>
+            <h3 class="hero-title">Knit Cardigan</h3>
+          </div>
+          <div class="price">
+            <span class="current">$120</span>
+            <span class="compare">$180</span>
+          </div>
+          <div class="sizes">S · M · L · XL</div>
+          <div class="actions">
+            <button class="pill primary">Add to cart</button>
+            <button class="pill ghost">Details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="new">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">New arrivals</p>
+          <h2>Freshly dropped silhouettes</h2>
+        </div>
+        <a class="ghost" href="#products">View all products →</a>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="tag">On sale</div>
+          <img src="images/products/Knit cardigan.jpg" alt="Knit cardigan" />
+          <div class="product-body">
+            <p class="kicker">Merino blend cardigan</p>
+            <h3>Coastline Cardigan</h3>
+            <div class="price-row">
+              <span class="current">$120</span>
+              <span class="compare">$180</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+        <article class="product sold">
+          <div class="tag">Sold out</div>
+          <img src="images/products/leatherjacket.jpg" alt="Leather jacket" />
+          <div class="product-body">
+            <p class="kicker">Supple leather outerwear</p>
+            <h3>Harbor Leather Jacket</h3>
+            <div class="price-row">
+              <span class="current">$320</span>
+            </div>
+            <button class="ghost" disabled>Notify me</button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="tag muted">New</div>
+          <img src="images/products/wide_leg_pants.jpg" alt="Wide leg pants" />
+          <div class="product-body">
+            <p class="kicker">Soft drape trousers</p>
+            <h3>Wide Leg Pants</h3>
+            <div class="price-row">
+              <span class="current">$140</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="tag">On sale</div>
+          <img src="images/products/handemade_scarf.jpg" alt="Handmade scarf" />
+          <div class="product-body">
+            <p class="kicker">Handmade textured scarf</p>
+            <h3>Handmade Scarf</h3>
+            <div class="price-row">
+              <span class="current">$68</span>
+              <span class="compare">$90</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="men">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Men</p>
+          <h2>Outerwear and layers</h2>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="tag">On sale</div>
+          <img src="images/products/leatherjacket.jpg" alt="Leather jacket" />
+          <div class="product-body">
+            <p class="kicker">Supple leather outerwear</p>
+            <h3>Harbor Leather Jacket</h3>
+            <div class="price-row">
+              <span class="current">$320</span>
+              <span class="compare">$380</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="tag muted">New</div>
+          <img src="images/products/Knit cardigan.jpg" alt="Knit cardigan" />
+          <div class="product-body">
+            <p class="kicker">Merino blend cardigan</p>
+            <h3>Coastline Cardigan</h3>
+            <div class="price-row">
+              <span class="current">$120</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="women">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Women</p>
+          <h2>Soft tailoring and flow</h2>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="tag muted">New</div>
+          <img src="images/products/wide_leg_pants.jpg" alt="Wide leg pants" />
+          <div class="product-body">
+            <p class="kicker">Soft drape trousers</p>
+            <h3>Wide Leg Pants</h3>
+            <div class="price-row">
+              <span class="current">$140</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+        <article class="product">
+          <div class="tag">On sale</div>
+          <img src="images/products/handemade_scarf.jpg" alt="Handmade scarf" />
+          <div class="product-body">
+            <p class="kicker">Handmade textured scarf</p>
+            <h3>Handmade Scarf</h3>
+            <div class="price-row">
+              <span class="current">$68</span>
+              <span class="compare">$90</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="accessories">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Accessories</p>
+          <h2>Finish the look</h2>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="tag">On sale</div>
+          <img src="images/products/handemade_scarf.jpg" alt="Handmade scarf" />
+          <div class="product-body">
+            <p class="kicker">Handmade textured scarf</p>
+            <h3>Handmade Scarf</h3>
+            <div class="price-row">
+              <span class="current">$68</span>
+              <span class="compare">$90</span>
+            </div>
+            <button class="ghost">Quick view</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="collections">
+      <div class="panel">
+        <p class="eyebrow">The Her Edition</p>
+        <h2>Sun-baked neutrals with metallic glints.</h2>
+        <p class="lede">Layerable polos, asymmetric knits, and breathable cardigans that go from studio to shoreline.</p>
+        <div class="chips">
+          <span class="chip">Polo shirts</span>
+          <span class="chip">Cardigans</span>
+          <span class="chip">Twin sets</span>
+        </div>
+        <a class="pill primary" href="#products">View the edit</a>
+      </div>
+      <div class="panel image">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="Her edition knitwear" />
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Shop all</p>
+          <h2>Modular pieces to mix</h2>
+        </div>
+        <div class="filters">
+          <button class="pill ghost">All</button>
+          <button class="pill ghost">Polos</button>
+          <button class="pill ghost">Cardigans</button>
+          <button class="pill ghost">Knit tees</button>
+        </div>
+      </div>
+      <div class="strip">
+        <div class="strip-card">
+          <h3>Polos</h3>
+          <p>Clean collars with breathable textures.</p>
+          <a class="ghost" href="#new">Shop polos →</a>
+        </div>
+        <div class="strip-card">
+          <h3>Cardigans</h3>
+          <p>Boxy drape with refined ribbing.</p>
+          <a class="ghost" href="#best">Shop cardigans →</a>
+        </div>
+        <div class="strip-card">
+          <h3>Knit tops</h3>
+          <p>Featherweight staples that layer well.</p>
+          <a class="ghost" href="#new">Shop tops →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="newsletter-card">
+        <p class="eyebrow">Newsletter</p>
+        <h2>Get early access and private drops.</h2>
+        <p class="lede">Monthly notes only. No spam, just pre-sale windows and styling guides.</p>
+        <form class="newsletter-form">
+          <input type="email" name="email" placeholder="you@example.com" required />
+          <button class="pill primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="newsletter-aside">
+        <p>We keep runs small to reduce waste. Subscribers get first dibs before public release.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h4>Information</h4>
+      <div class="footer-links">
+        <a href="#">Contact</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="footer-brand">
+      <div class="brand-mark">B</div>
+      <p>Developed for a modern knit collective.</p>
+      <p class="muted">© Teqlo Studios</p>
+    </div>
+  </footer>
+
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.nav-links');
+    navToggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+    // Shop Now submenu toggle
+    const navItem = document.querySelector('.nav-item.has-sub');
+    const navTrigger = document.querySelector('.nav-trigger');
+    if (navItem && navTrigger) {
+      const closeSub = () => {
+        navItem.classList.remove('open');
+        navTrigger.setAttribute('aria-expanded', 'false');
+      };
+
+      navTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const nowOpen = !navItem.classList.contains('open');
+        if (nowOpen) {
+          navItem.classList.add('open');
+        } else {
+          navItem.classList.remove('open');
+        }
+        navTrigger.setAttribute('aria-expanded', String(nowOpen));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!navItem.contains(e.target)) {
+          closeSub();
+        }
+      });
+    }
+
+    // Simple hero slider: cycles featured images and syncs dots/nav
+    const slides = Array.from(document.querySelectorAll('.hero-slide'));
+    const dots = Array.from(document.querySelectorAll('.hero-dots .dot'));
+    const nextBtn = document.querySelector('.hero-nav.next');
+    const prevBtn = document.querySelector('.hero-nav.prev');
+    const slider = document.querySelector('.hero-slider');
+    const heroTitle = document.querySelector('.hero-title');
+    let current = 0;
+    let timer;
+
+    function setSlide(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+      dots.forEach((dot, i) => dot.classList.toggle('active', i === current));
+      const activeTitle = slides[current]?.dataset.title || '';
+      if (heroTitle && activeTitle) heroTitle.textContent = activeTitle;
+    }
+
+    function startAuto() {
+      stopAuto();
+      timer = setInterval(() => setSlide(current + 1), 5000);
+    }
+
+    function stopAuto() {
+      if (timer) clearInterval(timer);
+    }
+
+    nextBtn?.addEventListener('click', () => { setSlide(current + 1); startAuto(); });
+    prevBtn?.addEventListener('click', () => { setSlide(current - 1); startAuto(); });
+    dots.forEach(dot => dot.addEventListener('click', () => { setSlide(Number(dot.dataset.index)); startAuto(); }));
+
+    slider?.addEventListener('mouseenter', stopAuto);
+    slider?.addEventListener('mouseleave', startAuto);
+
+    if (slides.length > 1) startAuto();
+
+    // Header color swap after hero
+    const header = document.querySelector('.site-header');
+    const syncHeader = () => {
+      if (!header) return;
+      const threshold = 10; // swap as soon as user scrolls
+      header.classList.toggle('scrolled', window.scrollY > threshold);
+    };
+    window.addEventListener('scroll', syncHeader, { passive: true });
+    window.addEventListener('resize', syncHeader);
+    syncHeader();
+  </script>
+</body>
+</html>
